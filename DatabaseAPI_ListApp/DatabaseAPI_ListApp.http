@@ -1,0 +1,186 @@
+@DatabaseAPI_ListApp_HostAddress = http://localhost:5010
+
+POST http://192.168.2.128:5010/api/tables/Login
+Content-Type: application/json
+{
+  "benutzer": "ad",
+  "kennwort": "1234"
+}
+
+###
+
+GET {{DatabaseAPI_ListApp_HostAddress}}/api/tables
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+GET {{DatabaseAPI_ListApp_HostAddress}}/api/tables/dbo/KHKArtikel/columns
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+GET {{DatabaseAPI_ListApp_HostAddress}}/api/tables/Lists
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+GET {{DatabaseAPI_ListApp_HostAddress}}/api/tables/json/Lists
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+GET {{DatabaseAPI_ListApp_HostAddress}}/api/tables/40/ListFields
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+GET {{DatabaseAPI_ListApp_HostAddress}}/api/tables/json/ad_public_Artikel_TEST/ListFields
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+GET {{DatabaseAPI_ListApp_HostAddress}}/api/tables/40/ListContent?page=1&sortColumn=Matchcode&ascending=true
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+GET {{DatabaseAPI_ListApp_HostAddress}}/api/tables/json/ad_public_Artikel_TEST/ListContent?page=1&sortColumn=Matchcode&ascending=true
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+POST http://192.168.2.128:5010/api/tables/WriteList
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+Content-Type: application/json
+{
+    "liste": "Adressen",
+    "schema": "dbo",
+    "tabelle": "KHKAdressen",
+    "besitzer": "Admin",
+    "sichtbar": "public",
+    "spalten": [
+    {
+      "spalte": "Adresse",
+      "titel": "Adresse",
+      "datentyp": "int",
+      "spaltennummer": 1,
+      "orientierung": "right",
+      "breite": 50
+    },
+    {
+      "spalte": "Matchcode",
+      "titel": "Suchbegriff",
+      "datentyp": "varchar",
+      "spaltennummer": 2,
+      "orientierung": "left",
+      "breite": 50
+    }
+  ]
+}
+
+
+###
+
+POST http://192.168.2.128:5010/api/tables/json/WriteList
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Content-Type: application/json
+Accept: application/json
+{
+    "liste": "Adressen",
+    "schema": "dbo",
+    "tabelle": "KHKAdressen",
+    "besitzer": "Admin",
+    "sichtbar": "public",
+    "spalten": [
+    {
+      "spalte": "Adresse",
+      "titel": "Adresse",
+      "datentyp": "int",
+      "spaltennummer": 1,
+      "orientierung": "right",
+      "breite": 50
+    },
+    {
+      "spalte": "Matchcode",
+      "titel": "Suchbegriff",
+      "datentyp": "varchar",
+      "spaltennummer": 2,
+      "orientierung": "left",
+      "breite": 50
+    }
+  ]
+}
+
+
+
+###
+
+POST http://192.168.2.128:5010/api/tables/40/DeleteList
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+POST http://192.168.2.128:5010/api/tables/json/Adressen/DeleteList
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Accept: application/json
+
+###
+
+POST http://192.168.2.128:5010/api/tables/40/UpdateList
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Content-Type: application/json
+{
+    "liste": "ad_public_Artikel_Test",
+    "schema": "dbo",
+    "tabelle": "KHKAdressen",
+    "besitzer": "Admin",
+    "sichtbar": "public",
+    "spalten": [
+    {
+      "spalte": "Adresse",
+      "titel": "Adresse",
+      "datentyp": "int",
+      "spaltennummer": 2,
+      "orientierung": "right",
+      "breite": 50
+    },
+    {
+      "spalte": "Matchcode",
+      "titel": "Suchbegriff",
+      "datentyp": "varchar",
+      "spaltennummer": 1,
+      "orientierung": "left",
+      "breite": 50
+    }
+  ]
+}
+
+###
+
+POST http://192.168.2.128:5010/api/tables/Register
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Content-Type: application/json
+{
+  "benutzer": "alexander",
+  "kennwort": "ABCDEFG1234567890"
+}
+
+      ###
+
+POST http://192.168.2.128:5010/api/tables/Login
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6ImFkIiwianRpIjoiNzY3MmI0NWQtNzAwNC00NDlkLWJlYzUtMDFhNDBmZDAyN2NjIiwibmJmIjoxNzk0NzYxMjc0LCJleHAiOjE3OTQ3NjQ4NzQsImlzcyI6Ikxpc3RBcHBBcGkiLCJhdWQiOiJMaXN0QXBwIn0.AO6-w1lfy_2o5QZJd9iYUARl3gcBkPjSb5XcI5DnDRE
+Content-Type: application/json
+{
+  "benutzer": "ad",
+  "kennwort": "1234"
+}
